@@ -1,4 +1,4 @@
-const C='piano-drill-931b139c';
+const C='piano-drill-17bfc3b7';
 const S='piano-drill-sounds-1f0e8030';
 const FILES=["./","index.html","manifest.webmanifest","THIRD-PARTY.txt","icon-180.png","icon-192.png","icon-512.png","icon.svg"];
 const SOUNDS=["sounds/bass.bin","sounds/drums.bin","sounds/index.json","sounds/piano-loud.bin","sounds/piano-soft.bin"];
